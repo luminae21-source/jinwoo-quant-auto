@@ -2,10 +2,10 @@
   "version": "v3.7.2",
   "factors": "v3.7.1 + Echo Momentum (Novy-Marx 2012)",
   "echo_weight": 1.0,
-  "timestamp": "2026-12-27T23:46:04.987922",
+  "timestamp": "2026-12-29T03:05:06.761213",
   "등급_분포": {
-    "S": 5,
-    "A": 5,
+    "S": 6,
+    "A": 4,
     "S+": 2,
     "B": 2,
     "C": 2,
